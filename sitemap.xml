@@ -29,4 +29,14 @@
     <priority>0.5</priority>
   </url>
 
+  <url>
+    <loc>https://genkilife.ai/privacy</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+
+  <url>
+    <loc>https://genkilife.ai/terms</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+
 </urlset>
