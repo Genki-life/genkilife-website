@@ -1,0 +1,45 @@
+/* The demo is separate from the inert AdSense template. */
+#banner-preview {
+  display: none;
+  scroll-margin-top: 40vh;
+  text-align: center;
+  padding-bottom: 40px;
+}
+#banner-preview:target { display: block; }
+#banner-preview small {
+  display: block;
+  color: #696974;
+  font: 11px/2 var(--sans);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.sample-banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: min(728px, 100%);
+  margin: auto;
+  min-height: 90px;
+  padding: 10px 0 10px 28px;
+  background: #fff1d9 url("rituals-preview.svg") right center / 72% 100% no-repeat;
+  color: #193a38;
+  text-align: left;
+}
+.sample-banner span {
+  font: bold 10px/1.6 var(--sans);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+.sample-banner strong { font: italic 29px/1.2 Georgia, serif; }
+@media (max-width: 700px) {
+  .sample-banner {
+    width: min(320px, 100%);
+    min-height: 100px;
+    padding-left: 12px;
+    background-size: 64% 100%;
+  }
+  .sample-banner span { font-size: 8px; }
+  .sample-banner strong { font-size: 18px; max-width: 115px; }
+}
+.rituals-ad { margin: 0 auto 40px; }
+.rituals-ad:has(ins[data-ad-status="unfilled"]) { display: none; }

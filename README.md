@@ -93,3 +93,11 @@ Claude's own workspace is temporary and resets. So we align like this:
 
 Keep commits small and frequent with clear messages — if an edit ever collides,
 `git diff` shows exactly what changed, and Git handles the merge, not memory.
+
+## Rituals banner (disabled)
+
+- Compare `/rituals.html` with `/rituals.html#banner-preview` on a local server, or use `/rituals#banner-preview` on Vercel. The fragment shows only a static illustration. It never starts AdSense.
+- The site entry in AdSense is `genkilife.ai`. After publishing the root `ads.txt`, check that the public URL returns the exact seller line as plain text. In Sites, choose Ads.txt and verify. This step does not serve ads.
+- Before requesting review, replace the privacy and terms placeholders, address unfinished content and set up applicable consent handling. Wait for Ready. Keep Auto ads off for manual placement.
+- In Ads → By ad unit, use Get code on `GenkiLife_Rituals_AfterBody` (4951375399). The code already sits in an inert template before the Mind section. The desktop format uses [Google's horizontal setting](https://support.google.com/adsense/answer/9183460). Mobile dimensions can vary.
+- For a separate production release, remove the sample and preview styles, and render the template contents only on the production site with the required consent controls. Load the Google script once per page. Check spacing, empty inventory and the mobile layout without clicking live ads. To disable, restore the inert template.
